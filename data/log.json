@@ -952,6 +952,39 @@
    "protein_g": 79,
    "carbs_g": 225,
    "fat_g": 69
+  },
+  {
+   "date": "2026-11-29",
+   "meals": [
+    {
+     "time": "20:40",
+     "desc": "Pepper soup with 1.5 small yams and 1.5 pieces of turkey (his half)",
+     "shared": true,
+     "kcal": 470,
+     "protein_g": 30,
+     "carbs_g": 44,
+     "fat_g": 18
+    },
+    {
+     "desc": "Eba and egusi (his half), one piece of chicken and one piece of beef",
+     "shared": true,
+     "kcal": 900,
+     "protein_g": 55,
+     "carbs_g": 85,
+     "fat_g": 38
+    },
+    {
+     "desc": "Fried plantain, about 10 slices",
+     "kcal": 350,
+     "protein_g": 2,
+     "carbs_g": 60,
+     "fat_g": 12
+    }
+   ],
+   "kcal": 1720,
+   "protein_g": 87,
+   "carbs_g": 189,
+   "fat_g": 68
   }
  ],
  "sessions": [
