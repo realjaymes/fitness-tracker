@@ -1011,7 +1011,9 @@
    "kcal": 1720,
    "protein_g": 80,
    "carbs_g": 195,
-   "fat_g": 67
+   "fat_g": 67,
+   "sleep_h": 8.0,
+   "energy": 4
   },
   {
    "date": "2026-12-01",
@@ -1027,7 +1029,9 @@
    "kcal": 470,
    "protein_g": 30,
    "carbs_g": 48,
-   "fat_g": 18
+   "fat_g": 18,
+   "sleep_h": 8.0,
+   "energy": 4
   }
  ],
  "sessions": [
