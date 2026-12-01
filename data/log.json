@@ -918,7 +918,9 @@
    "protein_g": 71,
    "carbs_g": 90,
    "fat_g": 59,
-   "steps": 8416
+   "steps": 8416,
+   "sleep_h": 10.0,
+   "energy": 6
   },
   {
    "date": "2026-11-28",
