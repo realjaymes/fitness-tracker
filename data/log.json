@@ -1024,12 +1024,20 @@
      "protein_g": 30,
      "carbs_g": 48,
      "fat_g": 18
+    },
+    {
+     "desc": "Okro soup with one wrap of fufu, beef and half a piece of chicken",
+     "shared": true,
+     "kcal": 840,
+     "protein_g": 36,
+     "carbs_g": 105,
+     "fat_g": 30
     }
    ],
-   "kcal": 470,
-   "protein_g": 30,
-   "carbs_g": 48,
-   "fat_g": 18,
+   "kcal": 1310,
+   "protein_g": 66,
+   "carbs_g": 153,
+   "fat_g": 48,
    "sleep_h": 8.0,
    "energy": 4
   }
