@@ -991,7 +991,43 @@
   },
   {
    "date": "2026-11-30",
-   "steps": 2542
+   "steps": 2542,
+   "meals": [
+    {
+     "desc": "Jollof rice with one piece of beef and one piece of chicken",
+     "kcal": 850,
+     "protein_g": 45,
+     "carbs_g": 95,
+     "fat_g": 32
+    },
+    {
+     "desc": "Oha soup with one wrap of fufu and one piece of chicken",
+     "kcal": 870,
+     "protein_g": 35,
+     "carbs_g": 100,
+     "fat_g": 35
+    }
+   ],
+   "kcal": 1720,
+   "protein_g": 80,
+   "carbs_g": 195,
+   "fat_g": 67
+  },
+  {
+   "date": "2026-12-01",
+   "meals": [
+    {
+     "desc": "Half portion jollof rice with half a croaker fish",
+     "kcal": 470,
+     "protein_g": 30,
+     "carbs_g": 48,
+     "fat_g": 18
+    }
+   ],
+   "kcal": 470,
+   "protein_g": 30,
+   "carbs_g": 48,
+   "fat_g": 18
   }
  ],
  "sessions": [
