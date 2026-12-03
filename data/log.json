@@ -1074,7 +1074,21 @@
   {
    "date": "2026-12-03",
    "sleep_h": 8.0,
-   "energy": 4
+   "energy": 4,
+   "meals": [
+    {
+     "time": "13:39",
+     "desc": "Asun (peppered goat meat), one plate, and one piece of chicken",
+     "kcal": 625,
+     "protein_g": 76,
+     "carbs_g": 6,
+     "fat_g": 33
+    }
+   ],
+   "kcal": 625,
+   "protein_g": 76,
+   "carbs_g": 6,
+   "fat_g": 33
   }
  ],
  "sessions": [
