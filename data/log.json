@@ -1047,7 +1047,34 @@
   },
   {
    "date": "2026-12-02",
-   "steps": 2159
+   "steps": 2159,
+   "sleep_h": 8.0,
+   "energy": 4,
+   "meals": [
+    {
+     "desc": "Vegetable soup with one portion of rice and a piece of chicken",
+     "kcal": 780,
+     "protein_g": 43,
+     "carbs_g": 78,
+     "fat_g": 32
+    },
+    {
+     "desc": "Pepper soup with 3 small pieces of yam and 3 pieces of turkey",
+     "kcal": 580,
+     "protein_g": 44,
+     "carbs_g": 52,
+     "fat_g": 20
+    }
+   ],
+   "kcal": 1360,
+   "protein_g": 87,
+   "carbs_g": 130,
+   "fat_g": 52
+  },
+  {
+   "date": "2026-12-03",
+   "sleep_h": 8.0,
+   "energy": 4
   }
  ],
  "sessions": [
