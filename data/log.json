@@ -1093,19 +1093,105 @@
   },
   {
    "date": "2026-12-04",
-   "steps": 2582
+   "steps": 2582,
+   "sleep_h": 8.0,
+   "energy": 7,
+   "meals": [
+    {
+     "desc": "Asun spaghetti, one portion",
+     "kcal": 650,
+     "protein_g": 35,
+     "carbs_g": 75,
+     "fat_g": 22
+    },
+    {
+     "desc": "Eba with okro soup, one piece of beef and one of chicken",
+     "kcal": 860,
+     "protein_g": 45,
+     "carbs_g": 92,
+     "fat_g": 33
+    }
+   ],
+   "kcal": 1510,
+   "protein_g": 80,
+   "carbs_g": 167,
+   "fat_g": 55
   },
   {
    "date": "2026-12-05",
-   "steps": 2415
+   "steps": 2415,
+   "sleep_h": 8.0,
+   "energy": 7,
+   "meals": [
+    {
+     "desc": "Jollof rice, one portion, one beef and one chicken",
+     "kcal": 800,
+     "protein_g": 45,
+     "carbs_g": 75,
+     "fat_g": 33
+    },
+    {
+     "desc": "Fufu with vegetable soup and one chicken",
+     "kcal": 730,
+     "protein_g": 32,
+     "carbs_g": 84,
+     "fat_g": 26
+    }
+   ],
+   "kcal": 1530,
+   "protein_g": 77,
+   "carbs_g": 159,
+   "fat_g": 59
   },
   {
    "date": "2026-12-06",
-   "steps": 2542
+   "steps": 2542,
+   "sleep_h": 8.0,
+   "energy": 7,
+   "meals": [
+    {
+     "desc": "Jollof rice, one portion, one beef and one chicken",
+     "kcal": 800,
+     "protein_g": 45,
+     "carbs_g": 75,
+     "fat_g": 33
+    },
+    {
+     "desc": "Fufu with oha soup and one turkey",
+     "kcal": 750,
+     "protein_g": 35,
+     "carbs_g": 86,
+     "fat_g": 27
+    }
+   ],
+   "kcal": 1550,
+   "protein_g": 80,
+   "carbs_g": 161,
+   "fat_g": 60
   },
   {
    "date": "2026-12-07",
-   "steps": 4349
+   "steps": 4349,
+   "meals": [
+    {
+     "desc": "Jollof spaghetti with salad and one chicken",
+     "kcal": 820,
+     "protein_g": 37,
+     "carbs_g": 85,
+     "fat_g": 34
+    },
+    {
+     "desc": "Asun spaghetti with two pieces of turkey",
+     "kcal": 1090,
+     "protein_g": 85,
+     "carbs_g": 75,
+     "fat_g": 48
+    }
+   ],
+   "kcal": 1910,
+   "protein_g": 122,
+   "carbs_g": 160,
+   "fat_g": 82
   }
  ],
  "sessions": [
