@@ -1897,6 +1897,22 @@
    "date": "2026-11-26",
    "type": "walk",
    "exercises": []
+  },
+  {
+   "date": "2026-12-08",
+   "type": "cardio",
+   "exercises": [
+    {
+     "name": "Bench Press",
+     "kg": 40,
+     "reps": [
+      10
+     ],
+     "rir": null
+    }
+   ],
+   "minutes": 40,
+   "note": "Football 30 min, cycling 10 min, plus bench press"
   }
  ],
  "body": [
