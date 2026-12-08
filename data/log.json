@@ -1192,6 +1192,31 @@
    "protein_g": 122,
    "carbs_g": 160,
    "fat_g": 82
+  },
+  {
+   "date": "2026-12-08",
+   "meals": [
+    {
+     "time": "08:00",
+     "desc": "4 pancakes with stew, cup of Milo with milk",
+     "kcal": 770,
+     "protein_g": 21,
+     "carbs_g": 96,
+     "fat_g": 33
+    },
+    {
+     "time": "13:30",
+     "desc": "Half portion spaghetti, two turkey",
+     "kcal": 700,
+     "protein_g": 53,
+     "carbs_g": 48,
+     "fat_g": 32
+    }
+   ],
+   "kcal": 1470,
+   "protein_g": 74,
+   "carbs_g": 144,
+   "fat_g": 65
   }
  ],
  "sessions": [
