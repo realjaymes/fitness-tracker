@@ -1217,7 +1217,34 @@
    "protein_g": 74,
    "carbs_g": 144,
    "fat_g": 65,
-   "steps": 8114
+   "steps": 8114,
+   "sleep_h": 8.0,
+   "energy": 7
+  },
+  {
+   "date": "2026-12-09",
+   "sleep_h": 8.0,
+   "energy": 7,
+   "meals": [
+    {
+     "desc": "Half portion beans, two slices of bread",
+     "kcal": 460,
+     "protein_g": 19,
+     "carbs_g": 70,
+     "fat_g": 12
+    },
+    {
+     "desc": "Half portion rice, half portion beans, one croaker fish, one turkey",
+     "kcal": 1160,
+     "protein_g": 89,
+     "carbs_g": 90,
+     "fat_g": 49
+    }
+   ],
+   "kcal": 1620,
+   "protein_g": 108,
+   "carbs_g": 160,
+   "fat_g": 61
   }
  ],
  "sessions": [
