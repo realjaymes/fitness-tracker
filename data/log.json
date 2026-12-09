@@ -1239,12 +1239,19 @@
      "protein_g": 89,
      "carbs_g": 90,
      "fat_g": 49
+    },
+    {
+     "desc": "Ofada rice with stew, one egg, one chicken, one turkey",
+     "kcal": 1050,
+     "protein_g": 68,
+     "carbs_g": 75,
+     "fat_g": 52
     }
    ],
-   "kcal": 1620,
-   "protein_g": 108,
-   "carbs_g": 160,
-   "fat_g": 61
+   "kcal": 2670,
+   "protein_g": 176,
+   "carbs_g": 235,
+   "fat_g": 113
   }
  ],
  "sessions": [
