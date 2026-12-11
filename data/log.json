@@ -1253,6 +1253,29 @@
    "carbs_g": 235,
    "fat_g": 113,
    "steps": 7763
+  },
+  {
+   "date": "2026-12-10",
+   "meals": [
+    {
+     "desc": "4 pancakes and scrambled eggs",
+     "kcal": 590,
+     "protein_g": 22,
+     "carbs_g": 61,
+     "fat_g": 29
+    },
+    {
+     "desc": "Half portion spaghetti with salad, one turkey, one croaker fish",
+     "kcal": 1040,
+     "protein_g": 77,
+     "carbs_g": 58,
+     "fat_g": 56
+    }
+   ],
+   "kcal": 1630,
+   "protein_g": 99,
+   "carbs_g": 119,
+   "fat_g": 85
   }
  ],
  "sessions": [
