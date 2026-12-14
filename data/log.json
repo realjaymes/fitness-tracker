@@ -1280,15 +1280,60 @@
   },
   {
    "date": "2026-12-11",
-   "steps": 3255
+   "steps": 3255,
+   "meals": [
+    {
+     "desc": "Jollof rice with chicken, Ribena, Lucozade Boost",
+     "kcal": 1060,
+     "protein_g": 37,
+     "carbs_g": 154,
+     "fat_g": 30
+    }
+   ],
+   "kcal": 1060,
+   "protein_g": 37,
+   "carbs_g": 154,
+   "fat_g": 30,
+   "sleep_h": 10.0,
+   "energy": 5
   },
   {
    "date": "2026-12-12",
-   "steps": 2333
+   "steps": 2333,
+   "meals": [
+    {
+     "desc": "Jollof rice with chicken, Ribena, Lucozade Boost",
+     "kcal": 1060,
+     "protein_g": 37,
+     "carbs_g": 154,
+     "fat_g": 30
+    }
+   ],
+   "kcal": 1060,
+   "protein_g": 37,
+   "carbs_g": 154,
+   "fat_g": 30,
+   "sleep_h": 10.0,
+   "energy": 5
   },
   {
    "date": "2026-12-13",
-   "steps": 576
+   "steps": 576,
+   "meals": [
+    {
+     "desc": "Jollof rice with chicken, Ribena, Lucozade Boost",
+     "kcal": 1060,
+     "protein_g": 37,
+     "carbs_g": 154,
+     "fat_g": 30
+    }
+   ],
+   "kcal": 1060,
+   "protein_g": 37,
+   "carbs_g": 154,
+   "fat_g": 30,
+   "sleep_h": 10.0,
+   "energy": 5
   }
  ],
  "sessions": [
