@@ -1337,27 +1337,191 @@
   },
   {
    "date": "2026-12-14",
-   "steps": 1433
+   "steps": 1433,
+   "sleep_h": 8.0,
+   "energy": 7,
+   "note": "Usual day, logged from memory",
+   "meals": [
+    {
+     "desc": "Jollof rice, one portion, one beef and one chicken",
+     "kcal": 800,
+     "protein_g": 45,
+     "carbs_g": 75,
+     "fat_g": 33
+    },
+    {
+     "desc": "Fufu or eba with soup and one or two pieces of meat",
+     "kcal": 780,
+     "protein_g": 37,
+     "carbs_g": 87,
+     "fat_g": 29
+    }
+   ],
+   "kcal": 1580,
+   "protein_g": 82,
+   "carbs_g": 162,
+   "fat_g": 62
   },
   {
    "date": "2026-12-15",
-   "steps": 3435
+   "steps": 3435,
+   "sleep_h": 8.0,
+   "energy": 7,
+   "note": "Usual day, logged from memory",
+   "meals": [
+    {
+     "desc": "Jollof rice, one portion, one beef and one chicken",
+     "kcal": 800,
+     "protein_g": 45,
+     "carbs_g": 75,
+     "fat_g": 33
+    },
+    {
+     "desc": "Fufu or eba with soup and one or two pieces of meat",
+     "kcal": 780,
+     "protein_g": 37,
+     "carbs_g": 87,
+     "fat_g": 29
+    }
+   ],
+   "kcal": 1580,
+   "protein_g": 82,
+   "carbs_g": 162,
+   "fat_g": 62
   },
   {
    "date": "2026-12-16",
-   "steps": 1273
+   "steps": 1273,
+   "sleep_h": 8.0,
+   "energy": 7,
+   "note": "Usual day, logged from memory",
+   "meals": [
+    {
+     "desc": "Jollof rice, one portion, one beef and one chicken",
+     "kcal": 800,
+     "protein_g": 45,
+     "carbs_g": 75,
+     "fat_g": 33
+    },
+    {
+     "desc": "Fufu or eba with soup and one or two pieces of meat",
+     "kcal": 780,
+     "protein_g": 37,
+     "carbs_g": 87,
+     "fat_g": 29
+    }
+   ],
+   "kcal": 1580,
+   "protein_g": 82,
+   "carbs_g": 162,
+   "fat_g": 62
   },
   {
    "date": "2026-12-17",
-   "steps": 1298
+   "steps": 1298,
+   "sleep_h": 8.0,
+   "energy": 7,
+   "note": "Usual day, logged from memory",
+   "meals": [
+    {
+     "desc": "Jollof rice, one portion, one beef and one chicken",
+     "kcal": 800,
+     "protein_g": 45,
+     "carbs_g": 75,
+     "fat_g": 33
+    },
+    {
+     "desc": "Fufu or eba with soup and one or two pieces of meat",
+     "kcal": 780,
+     "protein_g": 37,
+     "carbs_g": 87,
+     "fat_g": 29
+    }
+   ],
+   "kcal": 1580,
+   "protein_g": 82,
+   "carbs_g": 162,
+   "fat_g": 62
   },
   {
    "date": "2026-12-18",
-   "steps": 1758
+   "steps": 1758,
+   "sleep_h": 8.0,
+   "energy": 7,
+   "note": "Usual day, logged from memory",
+   "meals": [
+    {
+     "desc": "Jollof rice, one portion, one beef and one chicken",
+     "kcal": 800,
+     "protein_g": 45,
+     "carbs_g": 75,
+     "fat_g": 33
+    },
+    {
+     "desc": "Fufu or eba with soup and one or two pieces of meat",
+     "kcal": 780,
+     "protein_g": 37,
+     "carbs_g": 87,
+     "fat_g": 29
+    }
+   ],
+   "kcal": 1580,
+   "protein_g": 82,
+   "carbs_g": 162,
+   "fat_g": 62
   },
   {
    "date": "2026-12-19",
-   "steps": 1650
+   "steps": 1650,
+   "sleep_h": 8.0,
+   "energy": 7,
+   "note": "Usual day, logged from memory",
+   "meals": [
+    {
+     "desc": "Jollof rice, one portion, one beef and one chicken",
+     "kcal": 800,
+     "protein_g": 45,
+     "carbs_g": 75,
+     "fat_g": 33
+    },
+    {
+     "desc": "Fufu or eba with soup and one or two pieces of meat",
+     "kcal": 780,
+     "protein_g": 37,
+     "carbs_g": 87,
+     "fat_g": 29
+    }
+   ],
+   "kcal": 1580,
+   "protein_g": 82,
+   "carbs_g": 162,
+   "fat_g": 62
+  },
+  {
+   "date": "2026-12-20",
+   "sleep_h": 8.0,
+   "energy": 7,
+   "note": "Usual day, logged from memory",
+   "meals": [
+    {
+     "desc": "Jollof rice, one portion, one beef and one chicken",
+     "kcal": 800,
+     "protein_g": 45,
+     "carbs_g": 75,
+     "fat_g": 33
+    },
+    {
+     "desc": "Fufu or eba with soup and one or two pieces of meat",
+     "kcal": 780,
+     "protein_g": 37,
+     "carbs_g": 87,
+     "fat_g": 29
+    }
+   ],
+   "kcal": 1580,
+   "protein_g": 82,
+   "carbs_g": 162,
+   "fat_g": 62
   }
  ],
  "sessions": [
