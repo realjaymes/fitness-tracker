@@ -13,7 +13,8 @@
    },
    "rest": {
     "from": "2026-11-27",
-    "note": "Rest days until James says otherwise"
+    "to": "2026-12-20",
+    "note": "Rest from 27 November to 20 December 2026, ended on James's word"
    }
   },
   "targets": {
